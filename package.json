@@ -1,0 +1,16 @@
+{
+  "name": "agromaio-metas",
+  "version": "1.0.0",
+  "description": "Agromaio Agronegócios - metas e desempenho dos representantes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pdfkit": "^0.15.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true
+}

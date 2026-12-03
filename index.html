@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agromaio Metas</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- Login -->
+<div class="login" id="tela-login" hidden>
+  <form id="f-login" novalidate>
+    <div class="marca-login"><img id="login-logo" alt="Agromaio" hidden><b id="login-nome">Agromaio Agronegócios</b><span>Metas e desempenho da equipe comercial</span></div>
+    <div class="field"><label for="l-user">Usuário</label><select id="l-user"></select></div>
+    <div class="field"><label for="l-senha">Senha</label><input id="l-senha" type="password" autocomplete="current-password"></div>
+    <div class="err-msg" id="l-erro" hidden></div>
+    <button class="btn primary" type="submit">Entrar</button>
+  </form>
+</div>
+
+<!-- Aplicativo -->
+<div id="tela-app" hidden>
+  <header class="topo">
+    <div class="wrap">
+      <div class="brand"><img id="top-logo" alt="Agromaio" hidden><b id="top-nome">Agromaio</b><span>Metas</span></div>
+      <nav class="tabs" aria-label="Seções">
+        <button class="tab" data-view="painel">Painel da equipe</button>
+        <button class="tab" data-view="lancar">Lançar metas e vendas</button>
+        <button class="tab" data-view="desempenho">Desempenho individual</button>
+        <button class="tab" data-view="relatorios">Relatórios</button>
+        <button class="tab" data-view="config">Configurações</button>
+      </nav>
+      <div class="user"><span id="u-nome"></span><button class="btn sm" data-act="logout">Sair</button></div>
+    </div>
+  </header>
+  <main class="wrap" id="view"></main>
+</div>
+
+<!-- Modal: senha -->
+<div class="overlay" id="ov-senha" hidden>
+  <form class="modal" id="f-senha" role="dialog" aria-modal="true" aria-labelledby="senha-title" novalidate>
+    <header><h2 id="senha-title">Trocar senha</h2><button type="button" class="btn sm" data-close="ov-senha" id="senha-fechar">Fechar</button></header>
+    <p class="muted" id="senha-aviso" style="margin:0" hidden>Este é seu primeiro acesso. Crie uma senha pessoal para continuar.</p>
+    <div class="field"><label for="s-atual">Senha atual</label><input id="s-atual" type="password" autocomplete="current-password"></div>
+    <div class="field"><label for="s-nova">Nova senha (mínimo 6 caracteres)</label><input id="s-nova" type="password" autocomplete="new-password"></div>
+    <div class="field"><label for="s-conf">Repita a nova senha</label><input id="s-conf" type="password" autocomplete="new-password"></div>
+    <div class="err-msg" id="s-erro" hidden></div>
+    <footer><button type="submit" class="btn primary">Salvar nova senha</button></footer>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
